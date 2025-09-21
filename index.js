@@ -1,4 +1,6 @@
-function passwordValidator(password) {
+
+                   //parameter: password
+const passwordValidator=(password)=>{
     const minLength = 8;
     const hasUpperCase = /[A-Z]/.test(password);
     const hasLowerCase = /[a-z]/.test(password);
@@ -22,6 +24,13 @@ function passwordValidator(password) {
     }
     return "Password is valid."
 }
+
+
+
+
+
+
+    
 //use process.argv to get the password from command line arguments
 const args = process.argv.slice(2);
 console.log(args);
@@ -38,4 +47,3 @@ console.log(passwordValidator(password));
 // console
 
 
- 
